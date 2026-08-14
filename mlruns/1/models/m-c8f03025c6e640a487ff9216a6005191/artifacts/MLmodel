@@ -1,0 +1,23 @@
+artifact_path: /home/ubuntu/Desktop/MLOps/mlruns/1/models/m-c8f03025c6e640a487ff9216a6005191/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.skops
+    predict_fn: predict
+    python_version: 3.12.3
+  sklearn:
+    code: null
+    pickled_model: model.skops
+    serialization_format: skops
+    sklearn_version: 1.9.0
+    skops_trusted_types: null
+mlflow_version: 3.15.0
+model_id: m-c8f03025c6e640a487ff9216a6005191
+model_size_bytes: 1705774
+model_uuid: m-c8f03025c6e640a487ff9216a6005191
+prompts: null
+run_id: d04060ff250648d39e754beeb102f05b
+utc_time_created: '2026-08-03 11:24:57.776931'

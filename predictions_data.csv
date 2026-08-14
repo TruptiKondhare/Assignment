@@ -1,0 +1,11 @@
+y_test,preds,customer_region
+0,0,North
+0,0,North
+1,1,South
+1,0,South
+0,0,East
+1,1,East
+0,1,West
+1,1,West
+0,0,North
+1,1,South
